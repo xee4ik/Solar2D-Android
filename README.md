@@ -1,2 +1,17 @@
 # Solar2D-Android
 IDE Solar2D for Android devices
+
+## Features
+- Code editor with syntax highlighting
+- Built-in file manager
+- Building **APK** directly on Android
+- Downloading plugins from Solar2D GitHub repositories (just like in original Solar2D)
+- Creating and compiling custom **Java** plugins
+- Dexing with **dx**
+- Automatic app icon scaling for all screen densities
+- Manifest permissions editor
+- APK signing and instant installation
+
+## Credits
+- Based on SolarM builder: github.com/solarmoff-afk/SolarM-builder-plugin
+- Icons: Muhamad Ulum
