@@ -15,6 +15,21 @@ IDE Solar2D for Android devices
 - Manifest permissions editor
 - APK signing and instant installation
 
+## Screenshots
+
+| File Manager | Code Editor |
+| :---: | :---: |
+| <img src="screenshots/1.jpg" width="280" /> | <img src="screenshots/2.jpg" width="280" /> |
+
+<br>
+
+| APK Builder | Plugins |
+| :---: | :---: |
+| <img src="screenshots/3.jpg" width="280" /> | <img src="screenshots/4.jpg" width="280" /> |
+
+
+
+
 ## Credits
 - Based on [SolarM builder](github.com/solarmoff-afk/SolarM-builder-plugin)
 - Icons: Muhamad Ulum
