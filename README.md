@@ -1,7 +1,7 @@
 # Solar2D-Android
 IDE Solar2D for Android devices
 
-[Download APK](https://github.com/xee4ik/Solar2D-Android/blob/main/releases/SolarM%20v3.8.apk)
+[Download APK](https://github.com/xee4ik/Solar2D-Android/releases/download/v3.8/SolarM.v3.8.apk)
 
 
 ## Features
