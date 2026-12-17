@@ -13,5 +13,5 @@ IDE Solar2D for Android devices
 - APK signing and instant installation
 
 ## Credits
-- Based on SolarM builder: github.com/solarmoff-afk/SolarM-builder-plugin
+- Based on [SolarM builder](github.com/solarmoff-afk/SolarM-builder-plugin)
 - Icons: Muhamad Ulum
