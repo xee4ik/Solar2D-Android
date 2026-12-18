@@ -1,7 +1,7 @@
 # Solar2D-Mobile-ide
 IDE Solar2D for Android devices
 
-[Download APK]([https://github.com/xee4ik/Solar2D-Android/releases/download/v3.15/SolarMide.v3.15.apk])
+[Download APK](https://github.com/xee4ik/Solar2D-Android/releases/download/v3.15/SolarMide.v3.15.apk)
 
 ## Features
 - Code editor with syntax highlighting
