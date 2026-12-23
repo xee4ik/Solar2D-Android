@@ -1,0 +1,14 @@
+@name ru Всплывающие сообщения
+@name en Toast messages
+
+local toaster = require("plugin.toaster")
+
+@ru
+toaster.show(text [, long])
+  Показывает всплывающее сообщение.
+  long = true: показывать дольше.
+
+@en
+toaster.show(text [, long])
+  Shows a short pop-up message.
+  long = true: keep it on screen longer.

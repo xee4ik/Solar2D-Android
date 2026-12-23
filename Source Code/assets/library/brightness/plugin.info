@@ -1,0 +1,18 @@
+@name ru Яркость экрана
+@name en Screen brightness
+
+local brightness = require("plugin.brightness")
+
+@ru
+brightness.set(value)
+  Яркость экрана игры от 0.01 до 1.
+
+brightness.reset()
+  Возвращает яркость, выбранную в системе.
+
+@en
+brightness.set(value)
+  Game screen brightness from 0.01 to 1.
+
+brightness.reset()
+  Returns to the brightness chosen in the system.

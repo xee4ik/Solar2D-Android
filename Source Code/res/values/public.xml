@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <public type="color" name="icon_bg" id="0x7f010000" />
+    <public type="drawable" name="ic_add_folder" id="0x7f020000" />
+    <public type="drawable" name="ic_add_paper" id="0x7f020001" />
+    <public type="drawable" name="ic_add_piece" id="0x7f020002" />
+    <public type="drawable" name="ic_arrow" id="0x7f020003" />
+    <public type="drawable" name="ic_badge" id="0x7f020004" />
+    <public type="drawable" name="ic_book" id="0x7f020005" />
+    <public type="drawable" name="ic_draw" id="0x7f020006" />
+    <public type="drawable" name="ic_file" id="0x7f020007" />
+    <public type="drawable" name="ic_folder" id="0x7f020008" />
+    <public type="drawable" name="ic_game" id="0x7f020009" />
+    <public type="drawable" name="ic_launcher" id="0x7f02000a" />
+    <public type="drawable" name="ic_launcher_fg" id="0x7f02000b" />
+    <public type="drawable" name="ic_light_bulb" id="0x7f02000c" />
+    <public type="drawable" name="ic_paper" id="0x7f02000d" />
+    <public type="drawable" name="ic_photos" id="0x7f02000e" />
+    <public type="drawable" name="ic_piece" id="0x7f02000f" />
+    <public type="drawable" name="ic_read" id="0x7f020010" />
+    <public type="drawable" name="ic_robot" id="0x7f020011" />
+    <public type="drawable" name="ic_rocket" id="0x7f020012" />
+    <public type="drawable" name="ic_save" id="0x7f020013" />
+    <public type="drawable" name="ic_search" id="0x7f020014" />
+</resources>

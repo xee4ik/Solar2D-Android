@@ -1,0 +1,17 @@
+@name ru Поделиться
+@name en Share
+
+local share = require("plugin.share")
+
+@ru
+share.text(text)
+  Открывает системное окно «Поделиться» с этим текстом.
+
+share.file(path [, caption])
+  Делится файлом. path: полный путь, caption: подпись.
+@en
+share.text(text)
+  Opens the system share sheet with this text.
+
+share.file(path [, caption])
+  Shares a file. path: full path, caption: text under the file.

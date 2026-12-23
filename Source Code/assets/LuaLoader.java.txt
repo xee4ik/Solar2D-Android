@@ -1,0 +1,53 @@
+package plugin.__NAME__;
+
+import android.widget.Toast;
+import com.ansca.corona.CoronaActivity;
+import com.ansca.corona.CoronaEnvironment;
+import com.naef.jnlua.JavaFunction;
+import com.naef.jnlua.LuaState;
+import com.naef.jnlua.NamedJavaFunction;
+
+/*
+ * Пример использования в main.lua:
+ *   local p = require("plugin.__NAME__")
+ *   p.toast("Привет!")
+ *   print(p.sum(2, 3))
+ */
+public class LuaLoader implements JavaFunction {
+    @Override
+    public int invoke(LuaState L) {
+        NamedJavaFunction[] functions = { new ToastFunction(), new SumFunction() };
+        L.register(L.toString(1), functions);
+        return 1;
+    }
+
+    static class ToastFunction implements NamedJavaFunction {
+        @Override
+        public String getName() { return "toast"; }
+
+        @Override
+        public int invoke(LuaState L) {
+            final String text = L.checkString(1);
+            final CoronaActivity activity = CoronaEnvironment.getCoronaActivity();
+            if (activity != null) {
+                activity.runOnUiThread(new Runnable() {
+                    public void run() {
+                        Toast.makeText(activity, text, Toast.LENGTH_SHORT).show();
+                    }
+                });
+            }
+            return 0; // сколько значений вернули в Lua
+        }
+    }
+
+    static class SumFunction implements NamedJavaFunction {
+        @Override
+        public String getName() { return "sum"; }
+
+        @Override
+        public int invoke(LuaState L) {
+            L.pushNumber(L.checkNumber(1) + L.checkNumber(2));
+            return 1;
+        }
+    }
+}

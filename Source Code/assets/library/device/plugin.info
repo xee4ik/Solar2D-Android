@@ -1,0 +1,24 @@
+@name ru Устройство
+@name en Device
+
+local device = require("plugin.device")
+
+@ru
+device.model()
+  Производитель и модель, например "samsung SM-A515F".
+
+device.android()
+  Версия Android (API), например 34.
+
+device.language()
+  Язык системы, например "ru" или "en".
+
+@en
+device.model()
+  Manufacturer and model, e.g. "samsung SM-A515F".
+
+device.android()
+  Android version (API level), e.g. 34.
+
+device.language()
+  System language, e.g. "ru" or "en".

@@ -1,0 +1,18 @@
+@name ru Батарея
+@name en Battery
+
+local battery = require("plugin.battery")
+
+@ru
+battery.level()
+  Заряд в процентах (0-100) или -1, если узнать не удалось.
+
+battery.charging()
+  true, если устройство заряжается или заряжено.
+
+@en
+battery.level()
+  Charge in percent (0-100), or -1 if it is unknown.
+
+battery.charging()
+  true if the device is charging or full.
