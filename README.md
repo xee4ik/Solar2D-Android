@@ -32,3 +32,4 @@ IDE Solar2D for Android devices
 ## Credits
 - Based on [SolarM builder](github.com/solarmoff-afk/SolarM-builder-plugin)
 - Icons: Muhamad Ulum
+- создано Claude при моей поддержке (Xee4ik)
